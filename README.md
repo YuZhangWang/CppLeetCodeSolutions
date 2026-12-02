@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/80LeetCodeSolutions` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppLeetCodeSolutions`](https://github.com/YuZhangWang/CppLeetCodeSolutions) |
-| 配套博客 | [LeetCode 题解练习](https://yuzhang.wang/project-cpp-leet-code-solutions/) |
+| 配套博客 | [LeetCode 题解练习](https://yuzhang.wang/211-cpp-leet-code-solutions/) |
 
 ## 目录结构
 
@@ -152,7 +152,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[LeetCode 题解练习](https://yuzhang.wang/project-cpp-leet-code-solutions/)
+- 博客文章：[LeetCode 题解练习](https://yuzhang.wang/211-cpp-leet-code-solutions/)
 - GitHub 仓库：[CppLeetCodeSolutions](https://github.com/YuZhangWang/CppLeetCodeSolutions)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
